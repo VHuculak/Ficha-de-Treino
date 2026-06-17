@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino da Minha Gatinha</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div id="home-view">
+        <h1>Ficha de treino da minha gatinha</h1>
+        <div class="btn-group">
+            <button class="btn-treino" onclick="abrirTreino('lower1')">Lower 1</button>
+            <button class="btn-treino" onclick="abrirTreino('upper1')">Upper 1</button>
+            <button class="btn-treino" onclick="abrirTreino('lower2')">Lower 2</button>
+            <button class="btn-treino" onclick="abrirTreino('upper2')">Upper 2</button>
+        </div>
+    </div>
+
+    <div id="workout-view">
+        <h2 id="titulo-treino">TREINO</h2>
+        <div class="card-treino" id="lista-exercicios">
+            </div>
+
+        <div class="controles">
+            <button class="btn-acao btn-voltar" onclick="voltarHome()">⬅ Voltar</button>
+            <button class="btn-acao btn-zerar" onclick="zerarTreino()">Zerar Treino</button>
+        </div>
+    </div>
+
+    <div id="modal-gif">
+        <img id="img-gif" src="" alt="GIF do Exercício">
+        <button class="btn-fechar-modal" onclick="fecharModal()">Fechar</button>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
