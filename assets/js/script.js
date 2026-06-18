@@ -16,10 +16,10 @@ const treinos = {
         titulo: 'TREINO UPPER 1',
         exercicios: [
             { nome: 'Costas: Puxada Alta na Polia – 2 séries', gif: '' },
-            { nome: 'Costas: Remada Sentada na maquina – 2 séries', gif: '' },
+            { nome: 'Costas: Remada Sentada na Maquina – 2 séries', gif: '' },
             { nome: 'Ombros: Desenvolvimento sentado com halteres – 2 séries', gif: '' },
             { nome: 'Ombros: Elevação lateral com halteres – 2 séries', gif: '' },
-            { nome: 'Tríceps: Francês na Polia – 2 séries', gif: '' },
+            { nome: 'Tríceps: Corda na Polia – 2 séries', gif: '' },
             { nome: 'Peito: Crucifixo maquina (sentada) – 2 séries', gif: '' },
             { nome: 'Bíceps: Rosca na Barra W – 2 séries', gif: '' }
         ]
@@ -38,12 +38,12 @@ const treinos = {
     'upper2': {
         titulo: 'TREINO UPPER 2',
         exercicios: [
-            { nome: 'Costas: Remada baixa na Polia – 2 séries', gif: 'assets/gif/remada-baixa.gif' },
-            { nome: 'Costas: Remada Sentada na maquina – 2 séries', gif: 'assets/gif/remada-sentada.gif' },
+            { nome: 'Costas: Remada Sentada na maquina – 2 séries', gif: 'assets/gif/remada-baixa.gif' },
+            { nome: 'Costas: Puxada Alta na Polia – 2 séries', gif: 'assets/gif/remada-sentada.gif' },
             { nome: 'Bíceps: Rosca na Barra W – 2 séries', gif: 'assets/gif/rosca-w.gif' },
             { nome: 'Tríceps: Francês na Polia – 2 séries', gif: 'assets/gif/triceps-frances.gif' },
             { nome: 'Ombros: Elevação lateral – 3 séries', gif: 'assets/gif/elevacao-lateral.gif' },
-            { nome: 'Peito: Supino Reto com barra – 2 séries', gif: 'assets/gif/supino-reto.gif' }
+            { nome: 'Peito: Supino Reto Sentado na Maquina – 2 séries', gif: 'assets/gif/supino-reto.gif' }
         ]
     }
 };
